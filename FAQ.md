@@ -10,6 +10,10 @@ _The program will detect and alert users on most cameras which output a standard
 _Very little is required for hardware: ~7.5MB of memory when minimised._
 _The program requires at-least Windows Vista and .Net 4.5_
 
+**Where does the program save its configuration?**
+_The executable is portable and saves its configuration (Default Directory, Mute, Poll Rate and if its to start minimised) in the registry at the following location.   _
+`HKEY_CURRENT_USER\SOFTWARE\VB and VBA Program Settings\CCTV Monitor\Config`
+
 **What is the best Polling time?**
 _There is no best time. By default it is set at 1 second which can be increased to 240 seconds._
 _The longer the polling time, the less frequently the program will check and notify you of any new alerts from your camera._

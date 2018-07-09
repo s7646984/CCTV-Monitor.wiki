@@ -4,7 +4,7 @@
 _You will have to adjust the sensitivity of the motion detection on your camera or software. The CCTV Monitor has no control over motion detection or how often the camera takes a picture_
 
 **What brand of cameras does this program work for**
-_The program will detect and alert users on most cameras which output a standard '.jpg' into a folder. The next version will add support for '.png' images _
+_The program will detect and alert users on most cameras which output a standard '.jpg' into a folder. The next version will add support for '.png' images_
 
 **What are the hardware and software requirements **
 _Very little is required for hardware: ~7.5MB of memory when minimised. _
@@ -18,4 +18,4 @@ _The longer the polling time, the less frequently the program will check and not
 _Please send through your feedback and feature suggestions. The focus of this software is to be as lightweight and simple as possible. _
 
 **Can I use this program commercially**
-Absolutely, however it cannot be sold and must remain opensource if modified. 
+_Absolutely, however it cannot be sold and must remain opensource if modified. _

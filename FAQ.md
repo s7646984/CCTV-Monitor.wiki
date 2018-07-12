@@ -4,13 +4,14 @@
 _You will have to adjust the sensitivity of the motion detection on your camera or software. The CCTV Monitor has no control over motion detection or how often the camera takes a picture_
 
 **What brand of cameras does this program work for**
-_The program will detect and alert users on most cameras which output a standard '.jpg, .jpeg, .gif, .png, .bmp, .wmf ' formats into a folder. 
+_The program will detect and alert users on most cameras which output a standard '.jpg, .jpeg, .gif, .png, .bmp, .wmf ' formats into a folder._ 
+
 **What are the hardware and software requirements**
 _Very little is required for hardware: ~7.5MB of memory when minimised._
 _The program requires at-least Windows Vista and .Net 4.5_
 
 **Where does the program save its configuration?**
-_The executable is portable and saves its configuration (Default Directory, Mute, Poll Rate and if its to start minimised) in the registry at the following location.   _
+_The executable is portable and saves its configuration (Default Directory, Mute, Poll Rate and if its to start minimised) in the registry at the following location._
 `HKEY_CURRENT_USER\SOFTWARE\VB and VBA Program Settings\CCTV Monitor\Config`
 
 **What is the best Polling time?**

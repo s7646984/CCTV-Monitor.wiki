@@ -4,8 +4,7 @@
 _You will have to adjust the sensitivity of the motion detection on your camera or software. The CCTV Monitor has no control over motion detection or how often the camera takes a picture_
 
 **What brand of cameras does this program work for**
-_The program will detect and alert users on most cameras which output a standard '.jpg' into a folder. The next version will add support for '.png' images_
-
+_The program will detect and alert users on most cameras which output a standard '.jpg, .jpeg, .gif, .png, .bmp, .wmf ' formats into a folder. 
 **What are the hardware and software requirements**
 _Very little is required for hardware: ~7.5MB of memory when minimised._
 _The program requires at-least Windows Vista and .Net 4.5_
